@@ -1,0 +1,58 @@
+{
+  "incidents": [
+    {
+      "label": "Bus 42 · morning",
+      "mode": "bus",
+      "issue": "delay",
+      "delay_min": 75,
+      "fare": 5.5,
+      "documented": true,
+      "days_ago": 3
+    },
+    {
+      "label": "Metro line 2",
+      "mode": "metro",
+      "issue": "cancelled",
+      "delay_min": 0,
+      "fare": 5.5,
+      "documented": true,
+      "days_ago": 10
+    },
+    {
+      "label": "Train to airport",
+      "mode": "train",
+      "issue": "delay",
+      "delay_min": 140,
+      "fare": 18.0,
+      "documented": false,
+      "days_ago": 45
+    },
+    {
+      "label": "Bus 7 · lift broken",
+      "mode": "bus",
+      "issue": "accessibility",
+      "delay_min": 30,
+      "fare": 5.5,
+      "documented": true,
+      "days_ago": 6
+    },
+    {
+      "label": "Metro line 4",
+      "mode": "metro",
+      "issue": "overcharge",
+      "delay_min": 0,
+      "fare": 11.0,
+      "documented": true,
+      "days_ago": 2
+    },
+    {
+      "label": "Night bus 900",
+      "mode": "bus",
+      "issue": "delay",
+      "delay_min": 25,
+      "fare": 5.5,
+      "documented": false,
+      "days_ago": 90
+    }
+  ]
+}
